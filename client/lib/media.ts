@@ -1,0 +1,25 @@
+export const media = {
+  logo: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548137/charis/migrated/100cmx100cm-blue.png",
+  leaders: {
+    marara: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548154/charis/migrated/leaders/marara.jpg",
+    hiskel: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548148/charis/migrated/leaders/hiskel.jpg",
+    lense: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548153/charis/migrated/leaders/lense.jpg",
+    gelana: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548146/charis/migrated/leaders/gelana.png",
+    sena: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548157/charis/migrated/leaders/sena.png",
+    bontu: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548145/charis/migrated/leaders/boni.png",
+    lalisa: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548150/charis/migrated/leaders/lalisa.png",
+    kena: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548149/charis/migrated/leaders/kena.png",
+    gemechis: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548147/charis/migrated/leaders/gemechis.png",
+    naife: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548155/charis/migrated/leaders/naife.png",
+    abdisa: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548143/charis/migrated/leaders/abdsia.png",
+    latu: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548151/charis/migrated/leaders/latu.png",
+    samuel: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548156/charis/migrated/leaders/sami.png",
+    ayantu: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548144/charis/migrated/leaders/ayu.png",
+  },
+  testimonials: {
+    samuel: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548159/charis/migrated/sami.png",
+    lalisa: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548142/charis/migrated/lalo.png",
+    bontu: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548141/charis/migrated/boni.png",
+    bikila: "https://res.cloudinary.com/bzhwdxbr/image/upload/v1796548139/charis/migrated/biko.png",
+  },
+} as const;
